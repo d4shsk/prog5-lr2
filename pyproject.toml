@@ -51,9 +51,6 @@ Issues = "https://github.com/d4shsk/prog5-lr2/issues"
 [tool.setuptools.packages.find]
 where = ["src"]
 
-[tool.setuptools.package-data]
-openweather_client = ["py.typed"]
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-v"

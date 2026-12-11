@@ -8,12 +8,12 @@
 
 ## Что внутри
 
-- структура проекта с каталогом `src/` (`src/openweather_client/`);
-- клиент `OpenWeatherClient` для получения текущей погоды по городу, по координатам и прогноза (`get_current_weather`, `get_weather_by_coords`, `get_forecast`);
-- dataclass `WeatherData` для парсинга ответа API и функции форматирования/перевода температур (`format_weather`, `kelvin_to_celsius`, `celsius_to_fahrenheit`);
-- отдельные исключения для ошибок сети, неверного ключа (`401`) и ненайденного города (`404`);
-- простая консольная утилита `openweather-cli`;
-- сборка через `pyproject.toml` (PEP 517/518), поддержка Python 3.9+, тесты на `pytest` и CI в GitHub Actions на Linux, Windows и macOS.
+- структура проекта через папку `src/` (`src/openweather_client/`)
+- клиент `OpenWeatherClient` для погоды по городу, по координатам и прогноза (`get_current_weather`, `get_weather_by_coords`, `get_forecast`)
+- dataclass `WeatherData` для разбора ответа API и утилиты (`format_weather`, `kelvin_to_celsius`, `celsius_to_fahrenheit`)
+- отдельные исключения для ошибок сети, неверного ключа (`401`) и ненайденного города (`404`)
+- консольная команда `openweather-cli`
+- сборка через `pyproject.toml`, поддержка Python 3.9+, тесты на `pytest` и CI в GitHub Actions на Linux, Windows и macOS
 
 ## Установка
 

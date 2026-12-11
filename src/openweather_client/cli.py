@@ -27,7 +27,7 @@ def main(argv: list[str] | None = None) -> int:
 
     args = parser.parse_args(argv)
     if not args.api_key:
-        print("Укажи API-ключ через --api-key или OPENWEATHER_API_KEY", file=sys.stderr)
+        print("Не указан API-ключ (--api-key или OPENWEATHER_API_KEY)", file=sys.stderr)
         return 1
 
     try:
